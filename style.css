@@ -1,0 +1,395 @@
+section {
+		font-size: 30px;
+	font-weight: bolder;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+article {
+	background-color: lightgrey;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.porch {
+	/*background-color: skyblue;*/
+	position: absolute;
+	width: 25%;
+	height: 35%;
+	top: 0%;
+	left: 0%;
+}
+
+    .shoes {
+    background-color: sandybrown;
+	position: absolute;
+	width: 20%;
+	height: 55%;
+	top: 42%;
+	right: 38%;
+}
+
+    .mirror {
+    background-color: steelblue;
+	position: absolute;
+	width: 35%;
+	height: 5%;
+	bottom: -5%;
+	right: 23%;
+}
+
+.bathroom {
+	/*background-color: royalblue;*/
+	position: absolute;
+	width: 25%;
+	height: 65%;
+	top: 35%;
+	left: 0%;
+}
+
+    .toilet {
+	position: absolute;
+	width: 25%;
+	height: 25%;
+	top: 8%;
+	left: 15%;
+	border-radius: 30%;
+}
+
+    .bath_sink {
+    background-color: darkgrey;
+	position: absolute;
+	width: 45%;
+	height: 55%;
+	bottom: 5%;
+	left: 15%;
+	border-radius: 2%;
+}
+
+.mirror_1 {
+    background-color: steelblue;
+	position: absolute;
+	width: 4%;
+	height: 55%;
+	bottom: 5%;
+	left: 10%;
+}
+
+.living_room {
+	/*background-color: limegreen;*/
+	position: absolute;
+	width: 55%;
+	height: 65%;
+	top: 0%;
+	left: 25%;
+}
+
+    .table {
+	position: absolute;
+	width: 50%;
+	height: 33%;
+	top: 13%;
+	right: 14%;
+}
+
+    .chair {
+    background-color: lightslategrey;
+	position: absolute;
+	width: 20%;
+	height: 15%;
+	top: 48%;
+	right: 28%;
+	border-radius: 20%;
+}
+
+    .book_shelf {
+    background-color: peachpuff;
+	position: absolute;
+	width: 8%;
+	height: 35%;
+	top: 13%;
+	right: 6%; 
+}
+
+    .cabinet {
+    background-color: peachpuff;
+	position: absolute;
+	width: 8%;
+	height: 30%;
+	bottom: -15%;
+	right: 6%;
+}
+
+.bedroom {
+	/*background-color: mediumpurple;*/
+	position: absolute;
+	width: 75%;
+	height: 35%;
+	bottom: 0%;
+	left: 25%;
+}
+
+    .bed {
+    background-color: lightsteelblue;
+	position: absolute;
+	width: 48%;
+	height: 100%;
+	bottom: 10%;
+	left: 0%;
+	border-radius: 2%;
+}
+
+    .hanger {
+	position: absolute;
+	width: 5%;
+	height: 100%;
+	bottom: 10%;
+	right: 45%;
+}
+
+    .wardrobe {
+    background-color: saddlebrown;
+	position: absolute;
+	width: 3%;
+	height: 53%;
+	bottom: 15%;
+	right: 31%;
+}
+
+.kitchen {
+	/*background-color: yellow;*/
+	position: absolute;
+	width: 22%;
+	height: 65%;
+	top: 0%;
+	right: 0%;
+}
+
+    .sink {
+	position: absolute;
+	width: 40%;
+	height: 20%;
+	top: 15%;
+	left: 0%;
+	border-radius: 10%;
+}
+
+    .washer {
+	position: absolute;
+	width: 30%;
+	height: 20%;
+	top: 15%;
+	right: 25%;
+}
+
+    .ref {
+	position: absolute;
+	width: 38%;
+	height: 18%;
+	bottom: 0%;
+	right: 25%;
+}
+
+    .shelf {
+    background-color: sandybrown;
+	position: absolute;
+	width: 38%;
+	height: 25%;
+	bottom: -4%;
+	left: -2%;
+}
+
+.wall {
+	background-color: black;
+	position: absolute;
+	width: 0.3%;
+	height: 89%;
+	bottom: 3%;
+	left: 25%;
+}
+
+.wall_1 {
+	background-color: black;
+	position: absolute;
+	width: 0.3%;
+	height: 89%;
+	bottom: 3%;
+	right: 23%;
+}
+
+.wall_2 {
+	background-color: black;
+	position: absolute;
+	width: 25%;
+	height: 0.5%;
+	top: 38%;
+	left: 0%;
+}
+
+.wall_3 {
+	background-color: black;
+	position: absolute;
+	width: 23%;
+	height: 0.5%;
+	bottom: 30%;
+	right: 0%;
+}
+
+.wall_4 {
+	background-color: black;
+	position: absolute;
+	width: 90%;
+	height: 0.5%;
+	top: 8%;
+	right: 0%;
+}
+
+.wall_5 {
+	background-color: black;
+	position: absolute;
+	width: 77%;
+	height: 0.5%;
+	bottom: 3%;
+	left: 0%;
+}
+
+.wall_6 {
+	background-color: black;
+	position: absolute;
+	width: 0.3%;
+	height: 30%;
+	top: 8%;
+	left: 10%;
+}
+
+.exit {
+	background-color: dimgrey;
+	position: absolute;
+	width: 1.8%;
+	height: 18%;
+	top: 13%;
+	left: 25%;
+}
+
+.exit_1 {
+	background-color: dimgrey;
+	position: absolute;
+	width: 1.8%;
+	height: 18%;
+	top: 42%;
+	left: 25%;
+}
+
+.exit_2 {
+	background-color: dimgrey;
+	position: absolute;
+	width: 1.8%;
+	height: 20%;
+	top: 33%;
+	right: 23%;
+}
+
+.exit_3 {
+	background-color: dimgrey;
+	position: absolute;
+	width: 10%;
+	height: 4%;
+	top: 8%;
+	left: 12%;
+}
+
+.etc {
+	background-color: darkgrey;
+	position: absolute;
+	width: 20%;
+	height: 15%;
+	top: 9%;
+	right: 3%;
+	z-index: -1;
+}
+
+.etc_1 {
+    background-color: grey;
+	position: absolute;
+	width: 10%;
+	height: 20%;
+	bottom: 10%;
+	left: 4.5%;
+	border-radius: 50%;
+}
+
+.etc_2 {
+    background-color: steelblue;
+	position: absolute;
+	width: 5%;
+	height: 15%;
+	bottom: 22%;
+	left: 26%;
+	border-radius: 8%;
+}
+
+.etc_3 {
+    background-color: steelblue;
+	position: absolute;
+	width: 5%;
+	height: 15%;
+	bottom: 5%;
+	left: 26%;
+	border-radius: 8%;
+}
+
+.etc_4 {
+    background-color: saddlebrown;
+	position: absolute;
+	width: 4%;
+	height: 3%;
+	bottom: 58%;
+	left: 11%;
+}
+
+.etc_5 {
+    background-color: lightslategrey;
+	position: absolute;
+	width: 4%;
+	height: 9%;
+	top: 30%;
+	right: 3%;
+}
+
+.etc_6 {
+    background-color: dimgrey;
+	position: absolute;
+	width: 10%;
+	height: 6%;
+	top: 23%;
+	right: 36%;
+}
+
+.etc_7 {
+    background-color: dimgrey;
+	position: absolute;
+	width: 1.5%;
+	height: 4%;
+	top: 23%;
+	right: 34%;
+}
+
+.etc_8 {
+    background-color: black;
+	position: absolute;
+	width: 16%;
+	height: 2%;
+	top: 10%;
+	right: 33%;
+}
+
+.etc_9 {
+    background-color: black;
+	position: absolute;
+	width: 4%;
+	height: 4%;
+	top: 10%;
+	right: 39%;
+}
